@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 测试与输出
+.pytest_cache/
+output/
+outputs/
+retouched/
+*.zip
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 第三方人脸模型（体积较大），首次运行由 retouch/model_download.py 自动下载，
+# 校验值与来源见 retouch/data/README.md。
+retouch/data/*.onnx
+retouch/data/*.xml
